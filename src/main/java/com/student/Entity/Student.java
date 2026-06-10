@@ -1,0 +1,4 @@
+package com.student.Entity;
+
+public class Student {
+}
